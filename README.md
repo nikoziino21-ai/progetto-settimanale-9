@@ -1,1 +1,6 @@
 # progetto-settimanale-9
+Ho realizzato una web app in React ispirata all'interfaccia di Netflix usando Vite come strumento di sviluppo e Bootstrap per la parte grafica. L'idea era creare una pagina semplice e ordinata dove poter sfogliare diverse righe di film caricati dinamicamente tramite API, senza appesantire troppo la struttura.
+
+Per i dati ho collegato l'applicazione all'OMDb API tramite fetch e promise con .then(), gestendo anche gli stati di caricamento e gli eventuali messaggi di errore nel caso la risposta non andasse a buon fine o ci fossero problemi di rete. Ho organizzato la schermata in quattro sezioni dedicate ad altrettante saghe (Harry Potter, Il Signore degli Anelli, Star Wars e Pirati dei Caraibi), così da avere più carousels da confrontare e testare.
+
+Nella suddivisione dei componenti ho separato la barra di navigazione (MyNavbar), le singole righe dei film (MovieRow), una modale per i commenti (CommentModal) e il footer (MyFooter), tenendo la logica principale in App.jsx. Ho cercato di scrivere il codice in modo lineare/leggibile, evitando complicazioni inutili e tenendo sotto controllo anche la configurazione di Git con il .gitignore per non caricare node_modules sulla repository.
